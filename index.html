@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <title>For My Love ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      min-height: 100vh;
+      background: linear-gradient(180deg, #ffd1e8, #ff9acb);
+      background-attachment: fixed;
+      color: #ff1493;
+      text-align: center;
+      overflow-x: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .hearts {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 5;
+    }
+
+    .heart {
+      position: absolute;
+      animation: floatUp linear forwards;
+    }
+
+    @keyframes floatUp {
+      from {
+        transform: translateY(100vh);
+        opacity: 1;
+      }
+      to {
+        transform: translateY(-120vh);
+        opacity: 0;
+      }
+    }
+
+    .screen {
+  position: relative;
+  z-index: 1;
+  display: none;
+  width: 100%;
+  min-height: 100vh;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 40px 0;
+  overflow-y: auto;
+}
+
+
+    .screen.show { display: flex; }
+
+    .lock-container {
+      background: #fff0f6;
+      width: 85%;
+      max-width: 380px;
+      padding: 40px 25px;
+      border-radius: 30px;
+      box-shadow: 0 20px 40px rgba(255, 20, 147, 0.3);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .lock-container h1 {
+      font-family: cursive;
+      font-size: 32px;
+      margin: 15px 0 5px;
+      color: #ff1493;
+    }
+
+    .lock-container label {
+      font-size: 18px;
+      margin-bottom: 15px;
+      color: #ff69b4;
+    }
+
+    input[type="password"] {
+      width: 100%;
+      padding: 16px;
+      border-radius: 25px;
+      border: 2px solid #ffb6d9;
+      outline: none;
+      font-size: 18px;
+      text-align: center;
+      margin-bottom: 25px;
+      background: white;
+      color: #ff1493;
+    }
+
+    button {
+      width: 70%;
+      padding: 14px;
+      border-radius: 30px;
+      border: none;
+      background: linear-gradient(135deg, #ff69b4, #ff1493);
+      color: white;
+      font-size: 20px;
+      cursor: pointer;
+      box-shadow: 0 10px 25px rgba(255, 20, 147, 0.5);
+    }
+
+    button:hover { transform: scale(1.05); }
+
+    #error {
+      margin-top: 15px;
+      font-size: 14px;
+      color: red;
+      display: none;
+    }
+
+    .hidden { display: none; }
+    .fade {
+      opacity: 0;
+      animation: fadeIn 1s forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  .photo-box {
+      background: white;
+      width: 90%;
+      max-width: 500px;
+      padding: 15px;
+      border-radius: 25px;
+      box-shadow: 0 15px 30px rgba(255, 20, 147, 0.25);
+    }
+
+.photo-box img {
+  width: 100%;
+  max-height: 60vh;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+
+    .photo-box p {
+      margin-top: 10px;
+      font-size: 16px;
+      color: #ff1493;
+      font-weight: bold;
+    }
+</style>
+</head>
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<div class="screen show" id="lock">
+  <div class="lock-container">
+    <h1>🌸 𝓤𝓷𝓵𝓸𝓬𝓴 🌸</h1>
+    <label for="password">💖𝓔𝓷𝓽𝓮𝓻 𝓟𝓪𝓼𝓼𝔀𝓸𝓻𝓭💖</label>
+    <input type="password" id="password" />
+    <button onclick="unlock()">دخول💗 </button>
+    <p id="error">الباسورد غلط يا متخلف 😂</p>
+  </div>
+</div>
+
+<div class="screen hidden" id="content">
+  <div class="lock-container" style="max-width:700px;width:90%;background:white;">
+    <h1>🌸HaNoN🌸</h1>
+    <p><br>النهارده و انا بكتبلك الكلام دا حاسس اني برجع بالذاكرة لاول يوم دخلتي فيه حياتي من غير ما اعرف ان اليوم ده هيبقا علامة فارقة في عمري كله عدا سنتين من معرفتنا بس الحقيقة ان الاحساس اللي بينا اكبر من وقت واكبر من ارقام احساس كبر مع كل يوم عدا ومع كل موقف جمعنا ومع كل لحظة ضحك او حتى زعل 💞 في السنتين دول اتعلمت يعني ايه حد يدخل حياتك مش يعدي مرور الكرام حد يسيب اثر و يغير فيك حاجات من غير ما ياخد بالك انتي بقيتي جزء من يومي و من تفكيري و من دعواتي من كل حاجة بسيطة بتحصل معايا بقيت لما افرح عايز اشاركك و لما اتعب مش برتاح غير لما اكلمك 🥺❤️ مش دايما كانت الدنيا سهلة علينا عدا علينا سوء فهم و عدا زعل وعدت لحظات ضعف بس كل مرة كنا بنرجع اقوى لان اللي بينا كان دايما اكبر من اي حاجة تانية يمكن نغلط و يمكن نتعب بس عمري ما حسيت انك شخص عادي في حياتي انتي دايما الشخص اللي له مكانة مختلفة و مش شبه اي حد 🌸 بحبك حب هادي ساعات و جنوني ساعات برضو بس دايما حقيقي💞 بحبك حب مبني على عشرة و وقت ومواقف مش كلام فاضي ولا لحظة حماس بحبك و انا متطمن و انا قلقان و انا ضعيف و انا قوي بحبك في كل حالاتي 💗 وجودك علمني ان الحب مش بس كلام حلو الحب امان و احتواء و حد يحسسك انك مش لوحدك مهما الدنيا قست عليك علمني ان في حد ممكن يبقى الامان بتاعك الصغير تهرب له من الزحمة كلها وحد مجرد وجوده يهون كل حاجة 💗 و انا النهارده مش بحتفل بس بذكرى سنتين معرفة انا بحتفل بحكاية و بضحكة و باحساس كمل معايا ومكمل وبشخص اختاره قلبي قبل ما عقلي يفهم أي حاجة🫂♥️ و بتمني من قلبي ان اللي جاي يكون احلا و اجمل و اقرب و نعدي اي حاجة سوا زي ما عدينا اللي فات سوا 💖 كل سنة و احنا مع بعض و كل سنة و احنا سوا ومفيش حاجة تفرقنا عن بعض و كل سنة وانتي منورة عينا و حياتي دايما ❤️✨</p>
+    <button onclick="goToMedia()">👀 شوفي قلبي مخبيلك ايه كمان</button>
+  </div>
+</div>
+
+<div class="screen hidden" id="media">
+  <h2>💖اجمل حاجات في عمري💖</h2>
+
+  <div style="display:flex;flex-direction:column;gap:25px;align-items:center;">
+
+    <div class="photo-box">
+      <img src="https://b.top4top.io/p_3648s3hw11.jpg" alt="صورة 1" />
+      <p>اجمل ابتسامة ليكي 😍</p>
+    </div>
+
+    <div class="photo-box">
+      <img src="https://c.top4top.io/p_3648ldguf1.jpg" alt="صورة 2" />
+      <p>شكلك هنا عسل بطريقة 😘</p>
+    </div>
+
+    <div class="photo-box">
+      <img src="https://f.top4top.io/p_3648owzi21.jpg" alt="صورة 3" />
+      <p>ضحكتك بتخطف قلبي خطف 😭💗</p>
+    </div>
+
+  </div>
+
+  <div style="margin-top:30px;">
+    <video controls style="width:90%;max-width:500px;max-height:60vh;border-radius:20px;object-fit:cover;">
+      <source src="https://c.top4top.io/m_3648rh0q81.mp4" type="video/mp4">
+    </video>
+    <audio controls autoplay loop style="margin-top:20px;">
+      <source src="https://l.top4top.io/m_3648jh0id1.mp3" type="audio/mp3">
+    </audio>
+  </div>
+
+  <button style="margin-top:30px;" onclick="goToFinal()">دوسي هنا 💗</button>
+</div>
+
+<div class="screen hidden" id="final">
+  <div class="lock-container" style="background:white;">
+    <h1 style="font-size:36px;font-weight:bold;">I Love You ❤️</h1>
+    <div id="finalText" style="margin-top:20px;">
+      <p class="fade">انتي أجمل حاجة حصلتلي في عمري 💗</p>
+      <p class="fade">وجودك جنبي دايما بيكمل يومي💞</p>
+      <p class="fade">انتي نوري اللي بينور حياتي 😍</p>
+      <p class="fade">كل يوم بحبك أكتر من اللي قبله ❣️</p>
+      <p class="fade">وهفضل أحبك دايما 😘</p>
+      <p class="fade">💞M&H Forever💞</p>
+
+    </div>
+    <button onclick="restartSite()" style="margin-top:25px;">يلا من الاول 😍</button>
+  </div>
+  <h1>𝓜𝓪𝓭𝓮 𝓑𝔂 𝓜𝓸𝓱𝓪𝓶𝓮𝓭 𝓝𝓪𝓰𝔂</h1>
+</div>
+
+<script>
+const correctPassword = "M&H Forever";
+
+// رسائل مختلفة للباسورد الغلط
+const errorMessages = [
+  "الباسورد غلط يا متخلفة😂",
+  "وه غلط برضو 👀",
+  "بقا مش عارفة الباسورد يا جذمة 😡",
+  "غلط برضو يا ست هانم 🙂",
+  "لا دانتي باردة بقا 😂"
+
+];
+
+function unlock() {
+  const input = document.getElementById('password').value;
+  const error = document.getElementById('error');
+
+  if (input === correctPassword) {
+    document.getElementById('lock').classList.remove('show');
+    document.getElementById('lock').classList.add('hidden');
+
+    setTimeout(() => {
+      document.getElementById('content').classList.remove('hidden');
+      document.getElementById('content').classList.add('show');
+    }, 300);
+  } else {
+    const randomMsg = errorMessages[Math.floor(Math.random() * errorMessages.length)];
+    error.innerText = randomMsg;
+    error.style.display = 'block';
+    setTimeout(() => error.style.display = 'none', 3000);
+  }
+}
+
+function goToMedia() {
+  document.getElementById('content').classList.remove('show');
+  document.getElementById('content').classList.add('hidden');
+  document.getElementById('media').classList.remove('hidden');
+  document.getElementById('media').classList.add('show');
+}
+
+function goToFinal() {
+  document.getElementById('media').classList.remove('show');
+  document.getElementById('media').classList.add('hidden');
+  document.getElementById('final').classList.remove('hidden');
+  document.getElementById('final').classList.add('show');
+  startFinalAnimation();
+}
+
+function startFinalAnimation() {
+  const lines = document.querySelectorAll('#finalText .fade');
+  lines.forEach((line, i) => {
+    line.style.animationDelay = (i + 1) + 's';
+  });
+}
+
+function restartSite() {
+  document.getElementById('final').classList.remove('show');
+  document.getElementById('final').classList.add('hidden');
+  document.getElementById('lock').classList.remove('hidden');
+  document.getElementById('lock').classList.add('show');
+  document.getElementById('password').value = '';
+}
+
+const heartTypes = ['💖','❤️','💞','💝','💗'];
+const heartColors = ['#ff69b4','#ff1493','#ffb6c1','#ff6eb4','#ff4081'];
+const hearts = document.getElementById('hearts');
+
+setInterval(() => {
+  const heart = document.createElement('div');
+  heart.className = 'heart';
+  heart.innerHTML = heartTypes[Math.floor(Math.random() * heartTypes.length)];
+  heart.style.color = heartColors[Math.floor(Math.random() * heartColors.length)];
+  heart.style.left = Math.random() * 100 + 'vw';
+  heart.style.top = '100vh';
+  heart.style.fontSize = Math.random() * 30 + 20 + 'px';
+  heart.style.animationDuration = (5 + Math.random() * 5) + 's';
+  hearts.appendChild(heart);
+  setTimeout(() => heart.remove(), 10000);
+}, 200);
+</script>
+
+</body>
+</html>
